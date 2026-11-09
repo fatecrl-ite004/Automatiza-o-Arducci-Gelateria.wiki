@@ -58,6 +58,12 @@ Automatizao-Arducci-Gelateria-TCC/
 - **Administrador:** Caixa, clientes, estoque, sabores, financeiro, funcionários, mesas, relatórios e configurações.
 - **Painel de Controle:** comprovantes, prévias fiscais e editor visual do mobile.
 
+## Mapeamentos
+
+- [Mapeamento das telas e requisitos](Mapeamento-das-telas)
+- [Mapa do Cliente Arducci e do Visitante](Mapa-do-Cliente-e-do-Visitante)
+
+
 ## Etapa atual
 
 O protótipo utiliza **HTML, CSS e JavaScript**. Pagamentos, notas fiscais e permissões são simulados, com dados mantidos no navegador.
